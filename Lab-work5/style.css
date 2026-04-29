@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap');
+
+body {
+    background-color: #f4f0e6;
+    font-family: 'Roboto', sans-serif;
+    color: #2c2c2c;
+}
+
+.recipe-card {
+    background-color: #fcfaf5;
+    max-width: 900px;
+    border: 1px solid #e1d5c1;
+    border-radius: 20px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    color: #6a2c22;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    color: #5c6248;
+    text-align: center;
+}
+
+.box {
+    border: 1px solid #7c826c;
+    border-radius: 15px;
+    padding: 25px;
+    background-color: rgba(124, 130, 108, 0.03);
+}
+
+ul li::before {
+    content: "•";
+    color: #7c826c;
+    font-weight: bold;
+    display: inline-block; 
+    width: 1em;
+    margin-left: -1em;
+}
+
+ol li {
+    padding-left: 10px;
+}
+
+.recipe-image img {
+    max-height: 450px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.video-container {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #7c826c;
+}
+
+@media (max-width: 768px) {
+    .recipe-card {
+        padding: 20px !important;
+    }
+    h1 {
+        font-size: calc(1.5rem + 3vw);
+    }
+}
